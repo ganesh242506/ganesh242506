@@ -28,3 +28,13 @@ Connect
 ![Sivneo AI Homepage](sivneo-ai-homepage.jpeg)
 
 🌐 [Visit Sivneo AI](https://sivneo-ai-web.onrender.com/)
+
+### Technology Stack
+
+- Python
+- Flask
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- AI Model Integration
