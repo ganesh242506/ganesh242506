@@ -23,3 +23,8 @@ Connect
 
 - GitHub: https://github.com/ganesh242506
 - Project: https://sivneo-ai-web.onrender.com/
+### Sivneo AI – Homepage Preview
+
+![Sivneo AI Homepage](sivneo-ai-homepage.jpeg)
+
+🌐 [Visit Sivneo AI](https://sivneo-ai-web.onrender.com/)
