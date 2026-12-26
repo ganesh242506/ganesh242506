@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Siva Ganesh.N 👋
 
-<!--
-**ganesh242506/ganesh242506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence and Machine Learning Student at Vel Tech University.
 
-Here are some ideas to get you started:
+💻 Interested in Artificial Intelligence, Machine Learning, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Founder & Developer of "Sivneo AI" (https://sivneo-ai-web.onrender.com/), a free AI-powered study assistant for students.
+
+Skills I'm Learning
+
+- Python
+- C Programming
+- Git & GitHub
+- Artificial Intelligence & Machine Learning
+- Web Development
+
+Featured Project
+
+"Sivneo AI" (https://sivneo-ai-web.onrender.com/)
+An AI-powered study assistant designed to help students learn, code, and understand difficult topics.
+
+Connect
+
+- GitHub: https://github.com/ganesh242506
+- Project: https://sivneo-ai-web.onrender.com/
